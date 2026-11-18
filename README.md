@@ -1,9 +1,19 @@
-# Finance Assistant 💰
+# Finance Assistant
 
-A Python-based CLI tool used to convert currencies and track live gold prices.
+A **Python** command-line tool for **live currency conversion** and **gold price calculation in TL**.
 
-## How to Run
-1. Install dependencies:
-   pip install -r requirements.txt
-2. Run the script:
-   python main.py
+## Features
+
+- Converts between currencies using live rates from the [Frankfurter API](https://www.frankfurter.app/)
+- Calculates gold prices (gram, quarter, half and full) by scraping live prices from Bigpara
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+## Tech
+
+Python · requests · BeautifulSoup
